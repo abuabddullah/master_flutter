@@ -25,21 +25,35 @@ class MyFirstWidgetSTL extends StatelessWidget {
             child: Text("A"),
           ),
         ),
-        body: Center(
-          child: Container(
-            height: 200,
-            width: 200,
-            margin: EdgeInsets.all(20),
-            padding: EdgeInsets.all(20),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(20),
-              color: Colors.blue,
+        body: Column(
+          children: [
+            Container(
+              margin: EdgeInsets.all(20),
+              padding: EdgeInsets.all(10),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                color: Colors.blue,
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(20),
+                child: Image.asset('images/flutter_study.png'),
+              ),
             ),
-            child: Text(
-              "Flutter is applications for mobile, web, and desktop from a single codebase.",
-              style: TextStyle(color: Colors.white),
+            Container(
+              margin: EdgeInsets.all(20),
+              padding: EdgeInsets.all(10),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                color: Colors.red,
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(20),
+                child: Image.network(
+                  'https://c8.alamy.com/comp/FEDD23/abstract-running-man-symbol-winner-runner-logo-illustration-movement-FEDD23.jpg',
+                ),
+              ),
             ),
-          ),
+          ],
         ),
       ),
     );
