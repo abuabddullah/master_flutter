@@ -25,30 +25,21 @@ class MyFirstWidgetSTL extends StatelessWidget {
             child: Text("A"),
           ),
         ),
-        body: Column(
-          children: [
-            Row(
-              children: [
-                Container(height: 100, width: 100, color: Colors.red),
-                Container(height: 100, width: 100, color: Colors.green),
-                Container(height: 100, width: 100, color: Colors.blue),
-              ],
+        body: Center(
+          child: Container(
+            height: 200,
+            width: 200,
+            margin: EdgeInsets.all(20),
+            padding: EdgeInsets.all(20),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(20),
+              color: Colors.blue,
             ),
-            Row(
-              children: [
-                Container(height: 100, width: 100, color: Colors.red),
-                Container(height: 100, width: 100, color: Colors.green),
-                Container(height: 100, width: 100, color: Colors.blue),
-              ],
+            child: Text(
+              "Flutter is applications for mobile, web, and desktop from a single codebase.",
+              style: TextStyle(color: Colors.white),
             ),
-            Row(
-              children: [
-                Container(height: 100, width: 100, color: Colors.red),
-                Container(height: 100, width: 100, color: Colors.green),
-                Container(height: 100, width: 100, color: Colors.blue),
-              ],
-            ),
-          ],
+          ),
         ),
       ),
     );
