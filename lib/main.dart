@@ -25,14 +25,30 @@ class MyFirstWidgetSTL extends StatelessWidget {
             child: Text("A"),
           ),
         ),
-        body: Text(
-          "Hello World",
-          style: TextStyle(
-            fontSize: 30,
-            color: Colors.red,
-            fontWeight: FontWeight.bold,
-            letterSpacing: 2,
-          ),
+        body: Column(
+          children: [
+            Row(
+              children: [
+                Container(height: 100, width: 100, color: Colors.red),
+                Container(height: 100, width: 100, color: Colors.green),
+                Container(height: 100, width: 100, color: Colors.blue),
+              ],
+            ),
+            Row(
+              children: [
+                Container(height: 100, width: 100, color: Colors.red),
+                Container(height: 100, width: 100, color: Colors.green),
+                Container(height: 100, width: 100, color: Colors.blue),
+              ],
+            ),
+            Row(
+              children: [
+                Container(height: 100, width: 100, color: Colors.red),
+                Container(height: 100, width: 100, color: Colors.green),
+                Container(height: 100, width: 100, color: Colors.blue),
+              ],
+            ),
+          ],
         ),
       ),
     );
