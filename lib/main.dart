@@ -25,7 +25,15 @@ class MyFirstWidgetSTL extends StatelessWidget {
             child: Text("A"),
           ),
         ),
-        body: Text("Hello World"),
+        body: Text(
+          "Hello World",
+          style: TextStyle(
+            fontSize: 30,
+            color: Colors.red,
+            fontWeight: FontWeight.bold,
+            letterSpacing: 2,
+          ),
+        ),
       ),
     );
   }
